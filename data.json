@@ -1,0 +1,87 @@
+{
+    "userName": "Evano",
+    "userJob": "Project Manager",
+    "statistics": [
+        {
+            "number": 5.423,
+            "state": "increase",
+            "persentage": 16,
+            "img": "./assets/arrow-inc.svg"
+        },
+        {
+            "number": 1.893,
+            "state": "decrease",
+            "persentage": 1,
+            "img": "./assets/arrow-dec.svg"
+        },
+        {
+            "number": 189
+        }
+    ],
+    "customersData": [
+        {
+            "name": "Jane Cooper",
+            "company": "Microsoft",
+            "phone": "(225) 555-0118",
+            "email": "jane@microsoft.com",
+            "country": "United States",
+            "isActive": true
+        },
+        {
+            "name": "Floyd Miles",
+            "company": "Yahoo",
+            "phone": "(205) 555-0100",
+            "email": "floyd@yahoo.com",
+            "country": "Kiribati",
+            "isActive": false
+        },
+        {
+            "name": "Ahmed Ali",
+            "company": "Adobe",
+            "phone": "(249) 555-0107",
+            "email": "ahmedo@adobe.com",
+            "country": "Sudan",
+            "isActive": false
+        },
+        {
+            "name": "Marvin McKinney",
+            "company": "Tesla",
+            "phone": "(252) 555-0126",
+            "email": "marvin@tesla.com",
+            "country": "Iran",
+            "isActive": true
+        },
+        {
+            "name": "Jerome Bell",
+            "company": "Google",
+            "phone": "(629) 555-0129",
+            "email": "jerome@google.com",
+            "country": "Réunion",
+            "isActive": true
+        },
+        {
+            "name": "Kathryn Murphy",
+            "company": "Microsoft",
+            "phone": "(406) 555-0120",
+            "email": "kathryn@microsoft.com",
+            "country": "Curaçao",
+            "isActive": true
+        },
+        {
+            "name": "Jacob Jones",
+            "company": "Yahoo",
+            "phone": "(208) 555-0112",
+            "email": "jacob@yahoo.com",
+            "country": "Brazil",
+            "isActive": true
+        },
+        {
+            "name": "Kristin Watson",
+            "company": "Facebook",
+            "phone": "(704) 555-0127",
+            "email": "kristin@facebook.com",
+            "country": "Åland Islands",
+            "isActive": false
+        }
+    ]
+}

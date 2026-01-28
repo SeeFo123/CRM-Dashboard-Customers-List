@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>CRM Dashboard Customers List</title>
+</head>
+
+<body>
+
+    <div class="page">
+        <div class="side-menu">
+            <div class="title">
+                <img src="./assets/setting.svg">
+                <p>Dashboard</p>
+                <span>v.01</span>
+            </div>
+            <ul class="list">
+                <li> <img src="./assets/key-square.svg">
+                    <p>Dashboard</p>
+                </li>
+                <li> <img src="./assets/3d-square.svg">
+                    <p>Product</p>
+                </li>
+                <li class="active"> <img src="./assets/user-square.svg">
+                    <p>Customers</p>
+                </li>
+                <li> <img src="./assets/wallet-money.svg">
+                    <p>Income</p>
+                </li>
+                <li> <img src="./assets/discount-shape.svg">
+                    <p>Promote</p>
+                </li>
+                <li> <img src="./assets/message-question.svg">
+                    <p>Help</p>
+                </li>
+            </ul>
+
+            <div class="access-pro">
+                <p>Upgrade to PRO to get access all Features!</p>
+                <a class="btn">Get Pro Now!</a>
+            </div>
+
+            <div class="profile">
+                <img src="./assets/avatar.png" class="avatar">
+                <div class="info"></div>
+                <img src="./assets/arrow-down.svg" class="arrow">
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <div class="header">
+                <p class="title"></p>
+                <div class="search">
+                    <img src="./assets/search.svg">
+                    <input type="search" placeholder="Search">
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat customers">
+                    <img src="./assets/stats-customers.svg">
+                    <div class="numbers">
+                        <div class="total">Total Customers</div>
+                        <span class="num"></span>
+                        <span class="persentage"> <span> <img> </span> this month</span>
+                    </div>
+                </div>
+                <div class="stat members">
+                    <img src="./assets/stats-members.svg">
+                    <div class="numbers">
+                        <div class="total">Members</div>
+                        <span class="num"></span>
+                        <span class="persentage"> <span></span> this month</span>
+                    </div>
+                </div>
+                <div class="stat active">
+                    <img src="./assets/stats-active.svg">
+                    <div class="numbers">
+                        <div class="total">Active Now</div>
+                        <span class="num"></span>
+                        <div class="images">
+                            <img style="--i: 0;" src="./assets/avatar1.png" alt="">
+                            <img style="--i: -8px;" src="./assets/avatar2.png" alt="">
+                            <img style="--i: 8px;" src="./assets/avatar3.png" alt="">
+                            <img style="--i: 24px;" src="./assets/avatar4.png" alt="">
+                            <img style="--i: 40px;" src="./assets/avatar5.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-customers">
+                <div class="top-section">
+                    <div class="title">
+                        All Customers
+                        <span>Active Members</span>
+                    </div>
+                    <div class="search">
+                        <img src="./assets/search.svg">
+                        <input type="search" placeholder="Search">
+                    </div>
+                    <div class="sort"> Sort By: <span>Newest</span> <img src="./assets/arrow-down.svg"></div>
+                </div>
+
+                <table>
+                    <thead>
+                        <td>Customer Name</td>
+                        <td>Company</td>
+                        <td>Phone Number</td>
+                        <td>Email</td>
+                        <td>Country</td>
+                        <td>Status</td>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+
+                <div class="footer">
+                    <p>Showing data 1 to 8 of 256K entries</p>
+                    <ul class="pages">
+                        <li>&lt;</li>
+                        <li class="active">1</li>
+                        <li>2</li>
+                        <li>3</li>
+                        <li>4</li>
+                        <span>...</span>
+                        <li>40</li>
+                        <li>&gt;</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="note">
+        <p>your screen is <span>too small</span>, it can't show the webpage correctly.
+            <span>try it on a desktop screen.</span>
+        </p>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
